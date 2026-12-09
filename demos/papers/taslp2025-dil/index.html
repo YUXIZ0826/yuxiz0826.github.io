@@ -105,7 +105,7 @@
       from the LibriSpeech sub-100 set used in the pilot MUSHRA listening test,
       drawn from three ACE rooms; (ii) the dataset file lists for IEEE Sentences
       and LibriSpeech sub-100; (iii) the pilot MUSHRA results; (iv) the
-      cross-room (CR1) RIR configurations; and (v) miscellaneous downloads.
+      cross-room (CR) RIR configurations; and (v) miscellaneous downloads.
     </p>
 
     <div class="tabs">
@@ -199,7 +199,7 @@
           non-native English speakers, ages 20&ndash;60). Each participant
           rated six trials (two utterances &times; three rooms) covering six
           conditions: hidden reference, reverberant, WPE, BUDDy,
-          DIL<sub>matched</sub>, DIL<sub>CR1</sub>. The results below are
+          DIL<sub>matched</sub>, DIL<sub>CR</sub>. The results below are
           reported as <em>indications</em> rather than conclusive findings.
         </p>
 
@@ -242,7 +242,7 @@
               <td>2.62 / 12</td>
             </tr>
             <tr>
-              <td class="method">DIL<sub>CR1</sub></td>
+              <td class="method">DIL<sub>CR</sub></td>
               <td>2.59 / 4</td>
               <td>2.95 / 4</td>
               <td>3.45 / 0</td>
@@ -278,9 +278,9 @@
     <!-- =================== Cross-Room Config tab =================== -->
     <div id="crossroom" class="tab-content">
       <div class="card">
-        <h2>Cross-Room (CR1) RIR Configurations</h2>
+        <h2>Cross-Room (CR) RIR Configurations</h2>
         <p class="small">
-          DIL<sub>CR1</sub> denotes the practical setting in which the
+          DIL<sub>CR</sub> denotes the practical setting in which the
           candidate room impulse response (RIR) used as the prior is drawn
           from a different ACE room than the one where the reverberant signal
           was recorded. We adopt an <b>adjacent-T<sub>60</sub> pairing</b>: for
@@ -289,14 +289,23 @@
           represents a moderate, plausible mismatch rather than a worst-case
           one.
         </p>
+        <p class="small">
+          <b>Naming note.</b> In the paper, CR1, CR2 and CR3 denote priors
+          taken from Office&nbsp;2, Lecture Room&nbsp;1 and Lecture Room&nbsp;2
+          respectively (Table&nbsp;2), and the listening-test condition is
+          written DIL<sub>CR</sub>. The last column gives the corresponding
+          paper ID for each room. Audio file names and the raw MUSHRA score
+          file keep the internal label <code>dil_cr1</code> for this condition.
+        </p>
 
         <table class="tbl">
           <thead>
             <tr>
               <th>Measurement Room</th>
               <th>T<sub>60</sub> (s)</th>
-              <th>CR1 Prior (RIR Source)</th>
+              <th>CR Prior (RIR Source)</th>
               <th>Prior T<sub>60</sub> (s)</th>
+              <th>Paper ID (Table 2)</th>
             </tr>
           </thead>
           <tbody>
@@ -305,18 +314,21 @@
               <td>0.39</td>
               <td>Lecture Room 1 (ACE 508)</td>
               <td>0.64</td>
+              <td>CR2</td>
             </tr>
             <tr>
               <td class="method">Lecture Room 1 (ACE 508)</td>
               <td>0.64</td>
               <td>Office 2 (ACE 803)</td>
               <td>0.39</td>
+              <td>CR1</td>
             </tr>
             <tr>
               <td class="method">Lecture Room 2 (ACE 403a)</td>
               <td>1.25</td>
               <td>Lecture Room 1 (ACE 508)</td>
               <td>0.64</td>
+              <td>CR2</td>
             </tr>
           </tbody>
         </table>
@@ -378,7 +390,7 @@
       { label: "WPE",               suffix: "_wpe.wav"         },
       { label: "BUDDy",             suffix: "_buddy.wav"       },
       { label: "DIL (matched)",     suffix: "_dil_matched.wav" },
-      { label: "DIL (CR1)",         suffix: "_dil_cr1.wav"     }
+      { label: "DIL (CR)",          suffix: "_dil_cr1.wav"     }
     ];
 
     function el(tag, attrs = {}, children = []) {
